@@ -1,0 +1,45 @@
+{
+  "name": "next-js-boilerplate",
+  "author": "Ixartz (https://github.com/ixartz)",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build-local": "next build",
+    "start": "next start",
+    "analyze": "next experimental-analyze",
+    "lint": "ultracite check --type-aware --type-check",
+    "lint:fix": "ultracite fix --type-aware --type-check",
+    "check:types": "tsc --noEmit --pretty"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "7.5.12",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.2.2",
+    "@commitlint/config-conventional": "21.2.2",
+    "@commitlint/types": "21.2.0",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "25.9.5",
+    "@types/react": "19.2.18",
+    "lefthook": "2.1.10",
+    "oxfmt": "0.63.0",
+    "oxlint": "1.78.0",
+    "oxlint-tsgolint": "7.0.2001",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "ultracite": "7.10.5"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "postcss": {
+    "plugins": {
+      "@tailwindcss/postcss": {}
+    }
+  }
+}
